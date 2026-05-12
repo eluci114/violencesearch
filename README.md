@@ -4,6 +4,10 @@
 
 CCTV·감시 영상을 업로드하면 **3D ResNet(R3D-18)** 기반 모델로 구간별 폭력(격투) 가능성을 추정하고, 의심 구간을 목록·리포트로 보여주는 **Django REST API + React** 웹 애플리케이션입니다.
 
+## 바이브 코딩
+
+이 저장소는 **바이브 코딩**(AI와 대화하며 흐름에 맡겨 빠르게 만들고 다듬는 방식)으로 기획·구현·문서화가 이루어졌습니다. 아이디어를 올리고, 돌아가는 코드를 우선 확보한 뒤 README·설정·배포 준비를 차례로 정리하는 식으로 진행했습니다.
+
 ```bash
 git clone https://github.com/eluci114/violencesearch.git
 cd violencesearch
