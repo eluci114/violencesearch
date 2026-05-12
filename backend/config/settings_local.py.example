@@ -1,0 +1,25 @@
+"""
+로컬·비밀 설정 템플릿.
+
+사용법:
+  1) 이 파일을 복사:  settings_local.py
+  2) 아래 값을 본인 환경에 맞게 수정
+  3) settings_local.py 는 .gitignore 에 포함되어 커밋되지 않습니다.
+"""
+
+SECRET_KEY = "여기에-안전한-랜덤-문자열"
+
+DATABASES = {
+    "default": {
+        "ENGINE": "django.db.backends.mysql",
+        "NAME": "myweb",
+        "USER": "user",
+        "PASSWORD": "YOUR_MYSQL_PASSWORD",
+        "HOST": "localhost",
+        "PORT": "3306",
+    }
+}
+
+# 필요 시 아래처럼 DEBUG 등을 덮어쓸 수 있습니다.
+# DEBUG = True
+# ALLOWED_HOSTS = ["127.0.0.1", "localhost"]

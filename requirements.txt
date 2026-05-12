@@ -1,0 +1,15 @@
+# Django 6.x는 Python 3.12+ 권장 (https://docs.djangoproject.com/en/stable/releases/6.0/)
+Django>=6.0,<7
+djangorestframework>=3.15
+django-cors-headers>=4.6
+
+# MySQL — Windows 빌드 이슈 시 PyMySQL + django.db.backends.mysql 대체 검토
+mysqlclient>=2.2
+
+# AI / 영상
+torch>=2.2
+torchvision>=0.17
+opencv-python-headless>=4.9
+
+# torchvision.transforms.ToPILImage 등에서 사용
+Pillow>=10.0
